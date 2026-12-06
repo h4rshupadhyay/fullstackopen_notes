@@ -1,0 +1,60 @@
+{
+  "notes": [
+    {
+      "id": "1",
+      "content": "HTML is easy",
+      "important": true
+    },
+    {
+      "id": "2",
+      "content": "Browser can execute only JavaScript",
+      "important": false
+    },
+    {
+      "id": "3",
+      "content": "GET and POST are the most important methods of HTTP protocol",
+      "important": true
+    },
+    {
+      "id": "4",
+      "content": "C++ is the best language",
+      "important": true
+    },
+    {
+      "content": "Hiii. this is harsh",
+      "important": true,
+      "id": "YJ2YJoLKEvM"
+    },
+    {
+      "content": "testnote",
+      "important": true,
+      "id": "OTIk38hGXRs"
+    },
+    {
+      "content": "testbench",
+      "important": true,
+      "id": "OjaRcc7Dvgg"
+    },
+    {
+      "content": "test2",
+      "important": true,
+      "id": "0MuHSs__6RU"
+    },
+    {
+      "content": "new note",
+      "important": true,
+      "id": "oPs0NhM3ZF0"
+    },
+    {
+      "content": "",
+      "important": false,
+      "id": "5IbsWYJVYnQ"
+    },
+    {
+      "content": "afds",
+      "important": true,
+      "id": "vKh-7jtADaw"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
