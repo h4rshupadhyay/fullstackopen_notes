@@ -1,0 +1,7 @@
+PUT http://localhost:3001/api/notes/6b17ca6e071c7a2065e15f90
+Content-Type: application/json
+
+{
+    "content":"Halelujah JS",
+    "important" : true
+}
